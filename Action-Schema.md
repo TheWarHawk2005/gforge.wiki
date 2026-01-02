@@ -1,0 +1,1 @@
+Actions have 2 files, a JSON render controller and a JS compile output
