@@ -29,4 +29,6 @@ The render controller contains the following keys:
 * `toolbox_controller` - Describes the action as it is within the toolbox. Must contain a `group` key, and can have optional `tooltip`, `background_color`, and `color` options.  
 * `workspace_controller` - Describes the action as it is within the workspace. Must contain a `blueprint` key, and can have optional `label`, `background_color`, and `color` options.
 
+#### The Basics
+
 ## Compile Scripts
